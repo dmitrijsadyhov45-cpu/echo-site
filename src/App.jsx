@@ -675,10 +675,10 @@ export default function App() {
       <footer className="border-t border-[var(--color-border)] bg-[var(--color-bg-base)] pt-16 pb-8 mt-auto">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 mb-16">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 mb-16">
 
             {/* Колонка 1: Бренд */}
-            <div className="lg:col-span-4 flex flex-col items-center lg:items-start text-center lg:text-left">
+            <div className="lg:col-span-4 flex flex-col lg:items-start lg:text-left">
               <div className="flex items-center gap-4 mb-6">
                 <div className="text-left">
                   <h4
@@ -693,12 +693,12 @@ export default function App() {
                 </div>
               </div>
               <p className="text-sm text-[var(--color-text-400)] font-light leading-relaxed max-w-sm">
-                Ведущий источник глобальной финансовой аналитики, эксклюзивных новостей рынка криптовалют и фондовых бирж. Наша миссия — предоставлять точные данные для ваших лучших инвестиционных решений.
+                Источник глобальной финансовой аналитики, новостей рынка криптовалюты и фондовых бирж. Миссия платформы — предоставлять точные данные для ваших взвешенных инвестиционных решений.
               </p>
             </div>
 
             {/* Колонка 2: Разделы */}
-            <div className="lg:col-span-4 flex flex-col items-center lg:items-start w-full">
+            <div className="lg:col-span-4 flex flex-col lg:items-start w-full">
               <h5 className="text-[var(--color-gold-600-70)] text-xs tracking-[0.2em] uppercase mb-6 font-semibold">
                 Разделы
               </h5>
@@ -719,7 +719,7 @@ export default function App() {
             </div>
 
             {/* Колонка 3: Информация */}
-            <div className="lg:col-span-4 flex flex-col items-center lg:items-start w-full">
+            <div className="lg:col-span-4 flex flex-col lg:items-start w-full">
               <h5 className="text-[var(--color-gold-600-70)] text-xs tracking-[0.2em] uppercase mb-6 font-semibold">
                 Информация
               </h5>
