@@ -172,25 +172,6 @@ const marketData = [
   { symbol: "EUR/USD", value: "1.0854", change: "-0.12%", up: false },
 ];
 
-const LogoMark = ({ className }) => (
-  <svg viewBox="0 0 64 64" className={`drop-shadow-[var(--shadow-gold-soft)] ${className}`}>
-    <defs>
-      <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stopColor="var(--color-gold-300)" />
-        <stop offset="40%" stopColor="var(--color-gold-500)" />
-        <stop offset="70%" stopColor="var(--color-gold-600)" />
-        <stop offset="100%" stopColor="var(--color-gold-dark)" />
-      </linearGradient>
-    </defs>
-
-    <circle cx="32" cy="32" r="30" fill="var(--color-bg-base)" stroke="url(#goldGrad)" strokeWidth="2.5" />
-
-    <path d="M 32 10 L 34.68 25.53 L 39.78 24.22 L 38.47 29.32 L 54 32 L 38.47 34.68 L 39.78 39.78 L 34.68 38.47 L 32 54 L 29.32 38.47 L 24.22 39.78 L 25.53 34.68 L 10 32 L 25.53 29.32 L 24.22 24.22 L 29.32 25.53 Z" fill="url(#goldGrad)" />
-
-    <circle cx="32" cy="32" r="2.5" fill="var(--color-bg-base)" />
-  </svg>
-);
-
 export default function App() {
   const [activeTab, setActiveTab] = useState(getTabFromHash);
   const [articleId, setArticleId] = useState(getArticleFromHash);
@@ -464,7 +445,7 @@ export default function App() {
             <article
               key={post.id}
               className={`
-                group flex flex-col bg-[var(--color-bg-panel-50)] backdrop-blur-sm rounded-[var(--radius-base)] overflow-hidden border border-[var(--color-border)] hover:border-[var(--color-gold-500-30)] transition-all duration-500 hover:shadow-[var(--shadow-gold)] hover:-translate-y-1
+                group flex flex-col bg-[var(--color-bg-panel-50)] backdrop-blur-sm rounded-[var(--radius-base)] overflow-hidden border border-[var(--color-border)] hover:border-[var(--color-gold-500-30)] active:border-[var(--color-gold-500-30)] transition-all duration-500 hover:shadow-[var(--shadow-gold)] active:shadow-[var(--shadow-gold)] hover:-translate-y-1 active:-translate-y-1
                 ${isLarge ? 'md:col-span-2 lg:col-span-2' : ''}
               `}
             >
@@ -593,10 +574,6 @@ export default function App() {
               className="flex items-center gap-3 sm:gap-4 cursor-pointer group"
               onClick={() => navigateTo('main')}
             >
-              <div className="relative flex-shrink-0 group-hover:scale-105 transition-transform duration-500">
-                <LogoMark className="w-10 h-10 sm:w-14 sm:h-14" />
-              </div>
-
               <div className="flex flex-col">
                 <h1
                   className="text-lg sm:text-xl md:text-2xl tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-gold-200)] via-[var(--color-gold-500)] to-[var(--color-gold-600)] uppercase"
@@ -703,8 +680,7 @@ export default function App() {
             {/* Колонка 1: Бренд */}
             <div className="lg:col-span-4 flex flex-col items-center lg:items-start text-center lg:text-left">
               <div className="flex items-center gap-4 mb-6">
-                <LogoMark className="w-14 h-14 grayscale opacity-60" />
-                <div>
+                <div className="text-left">
                   <h4
                     className="text-lg sm:text-xl tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-gold-200)] via-[var(--color-gold-500)] to-[var(--color-gold-600)] uppercase"
                     style={{ fontFamily: 'var(--font-serif)', fontWeight: 600, letterSpacing: '0.05em' }}
