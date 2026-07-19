@@ -1,2 +1,4 @@
 @import "tailwindcss";
+@custom-variant group-active (&:is(:where(.group):active *));
+@custom-variant group-active-btn (&:is(:where(.group\/btn):active *));
 @import "./theme.css";

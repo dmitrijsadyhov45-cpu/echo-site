@@ -454,7 +454,7 @@ export default function App() {
                 <img
                   src={post.imageUrl}
                   alt={post.title}
-                  className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-in-out opacity-80 group-hover:opacity-100"
+                  className="w-full h-full object-cover transform group-hover:scale-105 group-active:scale-105 transition-transform duration-700 ease-in-out opacity-80 group-hover:opacity-100 group-active:opacity-100"
                   loading="lazy"
                 />
                 <div className="absolute top-4 left-4 z-20 flex gap-2">
@@ -475,7 +475,7 @@ export default function App() {
                 </div>
 
                 <h3
-                  className={`text-[var(--color-text-100)] mb-4 group-hover:text-[var(--color-gold-400)] transition-colors duration-300 leading-snug ${isLarge ? 'text-2xl sm:text-3xl' : 'text-lg sm:text-xl'}`}
+                  className={`text-[var(--color-text-100)] mb-4 group-hover:text-[var(--color-gold-400)] group-active:text-[var(--color-gold-400)] transition-colors duration-300 leading-snug ${isLarge ? 'text-2xl sm:text-3xl' : 'text-lg sm:text-xl'}`}
                   style={{ fontFamily: 'var(--font-serif)' }}
                 >
                   {post.title}
@@ -491,7 +491,7 @@ export default function App() {
                     className="flex items-center text-sm font-medium text-[var(--color-gold-500)] hover:text-[var(--color-gold-400)] group/btn transition-colors w-full justify-between border-t border-[var(--color-border)] pt-4"
                   >
                     Читать статью
-                    <ChevronRight size={18} className="transform group-hover/btn:translate-x-1 transition-transform" />
+                    <ChevronRight size={18} className="transform group-hover/btn:translate-x-1 group-active-btn:translate-x-1 transition-transform" />
                   </button>
                 </div>
               </div>
